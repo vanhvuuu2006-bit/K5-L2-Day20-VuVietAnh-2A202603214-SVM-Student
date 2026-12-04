@@ -1,0 +1,8 @@
+﻿sample_id,clip_id,frame,track_id,class,qc_code,severity,status,note
+1,c01,f01-f20,all,dataset,QCD-25,nang,PASS,"Du 10 dong sources.csv, co nguon va giay phep/dong y hop le"
+2,all,all,all,dataset,QCD-26,chinh,PASS,"Da lam mo bien so, mat nguoi va che GPS tren anh slide/form"
+3,all,all,all,dataset,QCD-27,nhe,PASS,"Du 10 clip x 20 frame, rong 1280px, ten %03d dung thu tu, khong trung"
+4,c03,f05,12,traffic_light,QCV-22,chinh,FAIL,"Flicker: mau den nhay do -> xanh -> do o f05"
+5,c04,f10,03,lane,QCV-21,chinh,PASS,"Giu nguyen 1 ID suot clip"
+6,c04,f11,03,lane,QCV-23,nhe,FAIL,"Duong vach giat >10px giua f10 va f11"
+7,c05,f08,07,traffic_sign,QCV-24,chinh,PASS,"Bat dau/ket thuc dung luc vao ra, co occluded khi bi che"

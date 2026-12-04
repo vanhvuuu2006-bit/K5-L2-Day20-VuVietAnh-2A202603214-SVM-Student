@@ -1,0 +1,6 @@
+﻿case_id,clip_id,frame_range,description,annotator_1,annotator_2,category,cr_id
+EC-01,c01,f08-f15,"Vach lan bi xe may che 3 frame roi hien lai",giu ID cu + occluded,mo track moi,B,CR-Team-01
+EC-02,c01,f01-f20,"Den dem nguoc gan sat den tin hieu giao thong",gop chung bbox,chi ve den chinh,B,CR-Team-02
+EC-03,c02,f05-f12,"Vach son hem bi mo >70% khong ro net",ve lane mo,bo qua chi ve drivable,C,CR-Team-03
+EC-04,c02,f14-f16,"Den tin hieu bi nham mau do sang vang do 1 nguoi nhin nham",color=red,color=yellow,A,Khong gui form (loi ca nhan)
+EC-05,c03,f01-f20,"Chu thoi gian va GPS camera hanh trinh che goc duoi trai",khong gan,ve de len chu,D,"Ghi vao sources.csv note + ignore region"

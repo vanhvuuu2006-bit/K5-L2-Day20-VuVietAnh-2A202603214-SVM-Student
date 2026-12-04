@@ -1,0 +1,6 @@
+﻿raw/
+*.mp4
+*.mov
+*.avi
+__pycache__/
+.DS_Store
